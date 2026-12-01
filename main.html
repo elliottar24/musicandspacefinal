@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music and Space Final</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css2?family=Firjar" />
+    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css2?family=Science+Gothic" />
+    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css2?family=Libre+Barcode" />
+
+</head>
+<body style="background-color: black; color:white; font-family: Firjar;">
+    <p style="text-align: center; padding-top: 12px; font-size: 13px;">
+        ★ Music and Space Final ★<br>★ Sofia Ewing ★ Riley Lomler ★ Elliott Rochholz ★ Bailey Madura ★
+    </p>
+   <h1 style="text-align: center; padding: 30px;">Music in Space Video Games</h1>
+ 
+   <!-- audio track import - ask for mp3 files -->
+    <audio id="Planet1">
+    <source src="horse.mp3" type="audio/mpeg">
+    </audio> 
+    <audio id="Planet2">
+    <source src="horse.mp3" type="audio/mpeg">
+    </audio> 
+    <audio id="Planet3">
+    <source src="horse.mp3" type="audio/mpeg">
+    </audio> 
+    <audio id="Planet4">
+    <source src="horse.mp3" type="audio/mpeg">
+    </audio> 
+
+   <!-- audio track script -->
+    <script> 
+    let Planet1 = document.getElementById("Planet1");
+    let Planet2 = document.getElementById("Planet2");
+    let Planet3 = document.getElementById("Planet3"); 
+    let Planet4 = document.getElementById("Planet4");
+
+    function playPlanet1() { 
+    Planet1.load();
+    Planet1.play(); 
+    Planet2.pause();
+    Planet3.pause();
+    Planet4.pause();
+    } 
+    function playPlanet2() { 
+    Planet2.load();
+    Planet2.play(); 
+    Planet1.pause();
+    Planet3.pause();
+    Planet4.pause();
+    } 
+    function playPlanet3() { 
+    Planet3.load();
+    Planet3.play(); 
+    Planet1.pause();
+    Planet2.pause();
+    Planet4.pause();
+    } 
+    function playPlanet4() { 
+    Planet4.load();
+    Planet4.play(); 
+    Planet1.pause();
+    Planet2.pause();
+    Planet3.pause();
+    } 
+
+</script> 
+   
+<div class="container">
+    <div class="row">
+    <div class="col-3">
+        
+        <div class="container" >
+        <!-- <audio controls>
+            <source src="horse.mp3" type="audio/mpeg">
+          </audio> -->
+        </div>
+        
+        <button class="btn" style="color:white" onclick="playPlanet1()">
+            <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.infypng.com%2Fdesigns%2Fpng%2Fplanet-earth-clipart-141005462.png" 
+        height="200px" width="200px">
+        Planet 1</button>
+        
+    </div>
+
+    <div class="col-3">
+        <div class="container" >
+        <!-- <audio controls>
+            <source src="horse.mp3" type="audio/mpeg">
+          </audio> -->
+        </div>
+        <button class="btn" style="color:white" onclick="playPlanet2()">
+            <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.infypng.com%2Fdesigns%2Fpng%2Fplanet-earth-clipart-141005462.png" 
+        height="200px" width="200px">
+        Planet 2</button>
+    </div>
+
+    <div class="col-3">
+        <div class="container" >
+        <!-- <audio controls>
+            <source src="horse.mp3" type="audio/mpeg">
+          </audio> -->
+        </div>
+        <button class="btn" style="color:white" onclick="playPlanet3()">
+            <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.infypng.com%2Fdesigns%2Fpng%2Fplanet-earth-clipart-141005462.png" 
+        height="200px" width="200px">
+        Planet 3</button>
+    </div>
+
+    <div class="col-3">
+        <div class="container" >
+        <!-- <audio controls>
+            <source src="horse.mp3" type="audio/mpeg">
+          </audio> -->
+        </div>
+        <button class="btn" style="color:white" onclick="playPlanet4()">
+            <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.infypng.com%2Fdesigns%2Fpng%2Fplanet-earth-clipart-141005462.png" 
+        height="200px" width="200px"> 
+        Planet 4</button>
+    </div>
+</div>
+</div> 
+
+
+
+</body>
+</html>
