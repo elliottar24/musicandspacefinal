@@ -19,16 +19,19 @@
  
    <!-- audio track import - ask for mp3 files -->
     <audio id="Planet1">
-    <source src="horse.mp3" type="audio/mpeg">
+    <source src="Planet1.mp3" type="audio/mpeg">
     </audio> 
     <audio id="Planet2">
-    <source src="horse.mp3" type="audio/mpeg">
+    <source src="Planet2.mp3" type="audio/mpeg">
     </audio> 
     <audio id="Planet3">
-    <source src="horse.mp3" type="audio/mpeg">
+    <source src="Planet3.mp3" type="audio/mpeg">
     </audio> 
     <audio id="Planet4">
-    <source src="horse.mp3" type="audio/mpeg">
+    <source src="Planet4.mp3" type="audio/mpeg">
+    </audio> 
+    <audio id="SolarSystem">
+    <source src="SolarSystem.mp3" type="audio/mpeg">
     </audio> 
 
    <!-- audio track script -->
@@ -37,6 +40,7 @@
     let Planet2 = document.getElementById("Planet2");
     let Planet3 = document.getElementById("Planet3"); 
     let Planet4 = document.getElementById("Planet4");
+    let SolarSystem = document.getElementById("SolarSystem");
 
     function playPlanet1() { 
     Planet1.load();
@@ -44,6 +48,7 @@
     Planet2.pause();
     Planet3.pause();
     Planet4.pause();
+    SolarSystem.pause();
     } 
     function playPlanet2() { 
     Planet2.load();
@@ -51,6 +56,7 @@
     Planet1.pause();
     Planet3.pause();
     Planet4.pause();
+    SolarSystem.pause();
     } 
     function playPlanet3() { 
     Planet3.load();
@@ -58,6 +64,7 @@
     Planet1.pause();
     Planet2.pause();
     Planet4.pause();
+    SolarSystem.pause();
     } 
     function playPlanet4() { 
     Planet4.load();
@@ -65,13 +72,22 @@
     Planet1.pause();
     Planet2.pause();
     Planet3.pause();
+    SolarSystem.pause();
+    } 
+    function playSolarSystem() { 
+    SolarSystem.load();
+    SolarSystem.play(); 
+    Planet1.pause();
+    Planet2.pause();
+    Planet3.pause();
+    SolarSystem.pause();
     } 
 
 </script> 
    
 <div class="container">
-    <div class="row">
-    <div class="col-3">
+    <div class="row" style="text-align: center;">
+    <div class="col-sm">
         
         <div class="container" >
         <!-- <audio controls>
@@ -82,11 +98,11 @@
         <button class="btn" style="color:white" onclick="playPlanet1()">
             <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.infypng.com%2Fdesigns%2Fpng%2Fplanet-earth-clipart-141005462.png" 
         height="200px" width="200px">
-        Planet 1</button>
+        <br>Planet 1</button>
         
     </div>
 
-    <div class="col-3">
+    <div class="col-sm">
         <div class="container" >
         <!-- <audio controls>
             <source src="horse.mp3" type="audio/mpeg">
@@ -95,10 +111,10 @@
         <button class="btn" style="color:white" onclick="playPlanet2()">
             <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.infypng.com%2Fdesigns%2Fpng%2Fplanet-earth-clipart-141005462.png" 
         height="200px" width="200px">
-        Planet 2</button>
+        <br>Planet 2</button>
     </div>
 
-    <div class="col-3">
+    <div class="col-sm">
         <div class="container" >
         <!-- <audio controls>
             <source src="horse.mp3" type="audio/mpeg">
@@ -107,28 +123,29 @@
         <button class="btn" style="color:white" onclick="playPlanet3()">
             <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.infypng.com%2Fdesigns%2Fpng%2Fplanet-earth-clipart-141005462.png" 
         height="200px" width="200px">
-        Planet 3</button>
+        <br>Planet 3</button>
     </div>
 
-    <div class="col-3">
-        <div class="container" >
+    <div class="col-sm">
+        <div class="fa-bounce" >
         <!-- <audio controls>
             <source src="horse.mp3" type="audio/mpeg">
           </audio> -->
-        </div>
-        <button class="btn" style="color:white" onclick="playPlanet4()">
+        
+        <button class="btn fa-beat" style="color:white" onclick="playPlanet4()">
             <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.infypng.com%2Fdesigns%2Fpng%2Fplanet-earth-clipart-141005462.png" 
         height="200px" width="200px"> 
-        Planet 4</button>
+        <br>Planet 4</button>
+    </div>
     </div>
 </div>
 </div> 
 
 <br><br>
 <details style="text-align: center;">
-  <summary>Enter The Solar System</summary>
+  <summary style="font-size: 18px;" onclick=""><b><u>Enter The Solar System</u></b></summary>
   <p>Artist statement/whatever other text</p>
 </details>
-
+<br><br>
 </body>
 </html>
