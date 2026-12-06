@@ -11,24 +11,21 @@
     <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css2?family=Libre+Barcode" />
 
 </head>
-<body style="background-color: black; color:white; font-family: Firjar;">
-    <p style="text-align: center; padding-top: 12px; font-size: 13px;">
-        ★ Music and Space Final ★ Sofia Ewing ★ Riley Lomler ★ Elliott Rochholz ★ Bailey Madura ★
-    </p>
-   <h1 style="text-align: center; padding: 20px;">Our Solar System</h1>
- 
+<body style="background-image: url('Screenshot\ 2026-12-06\ 004046.png'); background-size: cover; color:white; font-family: Firjar;">
+    
+   
    <!-- audio track import - ask for mp3 files -->
     <audio id="Planet1">
-    <source src="Planet1.mp3" type="audio/mpeg">
+    <source src="Elliotts Planet.mp3" type="audio/mpeg">
     </audio> 
     <audio id="Planet2">
-    <source src="Planet2.mp3" type="audio/mpeg">
+    <source src="Europa (Baileys Planet).mp3" type="audio/mpeg">
     </audio> 
     <audio id="Planet3">
-    <source src="Planet3.mp3" type="audio/mpeg">
+    <source src="Rileys Planet.mp3" type="audio/mpeg">
     </audio> 
     <audio id="Planet4">
-    <source src="Planet4.mp3" type="audio/mpeg">
+    <source src="Sofias Planet.mp3" type="audio/mpeg">
     </audio> 
     <audio id="SolarSystem">
     <source src="SolarSystem.mp3" type="audio/mpeg">
@@ -82,9 +79,34 @@
     Planet3.pause();
     SolarSystem.pause();
     } 
+    function pauseAll() {  
+    Planet1.pause();
+    Planet2.pause();
+    Planet3.pause();
+    Planet4.pause();
+    SolarSystem.pause();
+    } 
 
 </script> 
-   
+
+<style type="text/css">
+ .topcorner{
+   position:absolute;
+   top:0;
+   right:0px;
+   padding:10px;
+  }
+</style>
+<div class="topcorner;" >
+    <button class="btn" style="color:white; padding: 10px;" onclick="pauseAll()">
+            <img src="pause_white_button_icon_227845-925726187.png" 
+        height="50px" width="50px">
+        </button>
+        <h1 style="text-align: center; padding-bottom: 20px; padding-top:0px;"><b>Our Solar System</b></h1>
+</div>
+
+
+
 <div class="container">
     <div class="row" style="text-align: center;">
     <div class="col-sm">
@@ -98,7 +120,7 @@
         <button class="btn" style="color:white" onclick="playPlanet1()">
             <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.infypng.com%2Fdesigns%2Fpng%2Fplanet-earth-clipart-141005462.png" 
         height="200px" width="200px">
-        <br>Planet 1</button>
+        <br>Elliott's Planet</button>
         
     </div>
 
@@ -111,7 +133,7 @@
         <button class="btn" style="color:white" onclick="playPlanet2()">
             <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.infypng.com%2Fdesigns%2Fpng%2Fplanet-earth-clipart-141005462.png" 
         height="200px" width="200px">
-        <br>Planet 2</button>
+        <br>Europa (Bailey's Planet)</button>
     </div>
 
     <div class="col-sm">
@@ -123,7 +145,7 @@
         <button class="btn" style="color:white" onclick="playPlanet3()">
             <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.infypng.com%2Fdesigns%2Fpng%2Fplanet-earth-clipart-141005462.png" 
         height="200px" width="200px">
-        <br>Planet 3</button>
+        <br>Riley's Planet</button>
     </div>
 
     <div class="col-sm">
@@ -135,7 +157,7 @@
         <button class="btn fa-beat" style="color:white" onclick="playPlanet4()">
             <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.infypng.com%2Fdesigns%2Fpng%2Fplanet-earth-clipart-141005462.png" 
         height="200px" width="200px"> 
-        <br>Planet 4</button>
+        <br>Sofia's Planet</button>
     </div>
     </div>
 </div>
@@ -143,9 +165,23 @@
 
 <br><br>
 <details style="text-align: center;">
-  <summary style="font-size: 18px;" onclick=""><b><u>Enter The Solar System</u></b></summary>
-  <p>Artist statement/whatever other text</p>
+  <summary style="font-size: 18px;"><b><u>Enter The Solar System</u></b></summary>
+  <p>Click on the planets to hear their songs!</p>
 </details>
 <br><br>
+<br><br>
+<style>
+.footer {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  color: white;
+  background: rgba(0, 0, 0, 0.5)
+}
+</style>
+<div class="footer" style="text-align: center; padding-top: 12px; padding-bottom:0px; font-size: 13px;">
+        ★ Music and Space Final ★ Sofia Ewing ★ Riley Lomler ★ Elliott Rochholz ★ Bailey Madura ★
+</div>
 </body>
 </html>
